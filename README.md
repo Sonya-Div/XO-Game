@@ -41,7 +41,7 @@ An interactive, responsive, and cinematic **Tic-Tac-Toe (XO)** web game built fr
 ## 🚀 How to Run the Project | كيف تشغل المشروع
 
 1. Clone or download this repository.
-2. Open the ` https://sonya-div.github.io/XO-Game/` file directly in any modern web browser.
+2. Open the `https://sonya-div.github.io/XO-Game/` file directly in any modern web browser.
 ---
 1. قم بتحميل أو عمل Clone للمستودع.
-2. افتح ملف ` https://sonya-div.github.io/XO-Game/` مباشرة عبر أي متصفح إنترنت.
+2. افتح ملف `https://sonya-div.github.io/XO-Game/` مباشرة عبر أي متصفح إنترنت.
